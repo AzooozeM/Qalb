@@ -32,7 +32,7 @@
 
 1. **حمّل** `QalbSetup.exe` من الزر فوق.
 2. **ثبّته وشغّله**. تظهر أيقونته جنب الساعة.
-3. **إذا كتبت بلغة غلط**: حدّد النص (أو لا تحدد شيئًا لتصحيح السطر كله) واضغط <kbd>Alt</kbd> + <kbd>Y</kbd>.
+3. **إذا كتبت بلغة غلط**: حدّد النص (أو لا تحدد شيئًا لتصحيح السطر اللي تكتب فيه) واضغط <kbd>Alt</kbd> + <kbd>Y</kbd>.
 
 يصحّح النص، ويحوّل لغة الكيبورد للغة الصحيحة عشان تكمل كتابة.
 
@@ -43,7 +43,9 @@
 - **ذكي مع النص المختلط**: يصحّح الجزء الغلط فقط.
 - **يدعم لغات الكيبورد اللي عندك**: يتعرّف تلقائيًا على لغة الكيبورد المثبتة في جهازك (عربي، فارسي، روسي، فرنسي…) بدون أي إعداد.
 - **مصمّم للألعاب بأمان**: يتوقف تلقائيًا عند تشغيل الألعاب اللي فيها أنظمة مكافحة غش معروفة، وما يلمس اللعبة نفسها أبدًا. وتقدر تضيف أي لعبة لقائمة الإيقاف بنفسك.
-- **خفيف جدًا**: ما يستهلك المعالج وهو ينتظر.
+- **آمن على شغلك**: بدون تحديد ما يلمس إلا السطر الحالي، وما يكتب أبدًا في نافذة غير اللي كنت فيها، والحافظة ترجع لك كما كانت.
+- **خفيف وسريع**: ما يستهلك المعالج وهو ينتظر، والتصحيح يتم في أقل من ربع ثانية.
+- **سهل الوصول**: يدعم قارئ الشاشة (Narrator و NVDA) ووضع التباين العالي في ويندوز.
 - **ثلاث ثيمات** (ScripX، داكن، فاتح)، وحجم خط قابل للتكبير، والواجهة بالعربي والإنجليزي.
 - **يشتغل مع ويندوز ويتحدّث تلقائيًا**: يبدأ مع الجهاز، ويثبّت التحديثات بنفسه وأنت مسكّر نافذته. كل تحديث موقّع رقميًا ويُتحقق منه قبل التثبيت، وتقدر توقف الخيارين من الإعدادات.
 
@@ -67,7 +69,7 @@
 
 1. **Download** `QalbSetup.exe` from the button above.
 2. **Install and run it.** Its icon appears next to the clock.
-3. **Typed in the wrong language?** Select the text (or nothing, to fix the whole line) and press <kbd>Alt</kbd> + <kbd>Y</kbd>.
+3. **Typed in the wrong language?** Select the text (or nothing, to fix the line you're typing) and press <kbd>Alt</kbd> + <kbd>Y</kbd>.
 
 Qalb fixes the text and switches your keyboard to the right language so you can keep typing.
 
@@ -78,7 +80,9 @@ Qalb fixes the text and switches your keyboard to the right language so you can 
 - **Smart with mixed text**: only the wrong part gets fixed.
 - **Supports the keyboards you have**: detects the layouts installed on your PC (Arabic, Persian, Russian, French…) with no setup.
 - **Designed to be safe in games**: pauses itself when a game with a known anti-cheat system is running, and never touches the game itself. You can add any game to the pause list yourself.
-- **Very light**: uses no CPU while it waits.
+- **Safe for your work**: with nothing selected it only touches the current line, it never types into a window you switched to, and your clipboard comes back as it was.
+- **Light and fast**: uses no CPU while it waits, and fixes text in under a quarter of a second.
+- **Accessible**: works with screen readers (Narrator, NVDA) and Windows high-contrast mode.
 - **Three themes** (ScripX, Dark, Light), adjustable text size, Arabic and English interface.
 - **Starts with Windows and updates itself**: installs updates on its own while its window is closed. Every update is digitally signed and verified first, and you can turn both off in the settings.
 
